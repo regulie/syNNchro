@@ -3,7 +3,7 @@ from pathlib import Path
 
 
 
-from graphics.graphic import Graphic, Side, GraphicConfig
+from ..graphics.graphic import Graphic, Side, GraphicConfig
 from iolib.paths import get_base_dir
 
 
