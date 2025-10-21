@@ -109,6 +109,8 @@ class Graphic:
 
         df = set_at_fountain(df,A,B)
 
+        df = df.drop_duplicates(subset=[time_col, name_col, side_col])
+
         self._df = df
         return self
 

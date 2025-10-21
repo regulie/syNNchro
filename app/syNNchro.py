@@ -1,9 +1,15 @@
 import streamlit as st
 from pathlib import Path
 
+import sys
+
+ROOT = Path(__file__).resolve().parents[1]  
+if str(ROOT) not in sys.path:
+    sys.path.insert(0, str(ROOT))
 
 
-from ..graphics.graphic import Graphic, Side, GraphicConfig
+
+from graphics.graphic import Graphic, Side, GraphicConfig
 from iolib.paths import get_base_dir
 
 
